@@ -1,0 +1,9 @@
+cd git_challenge
+git init
+echo "Hello, World!" >> hello_world.txt
+git add hello_world.txt
+git commit -m "1回目のコミット"
+echo "こんにちは、世界！" >> hello_world.txt
+git add hello_world.txt
+git commit -m "2回目のコミット"
+git log --oneline
